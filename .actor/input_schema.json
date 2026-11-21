@@ -1,0 +1,45 @@
+{
+    "title": "IndiaMART Supplier Scraper",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "urls": {
+            "title": "IndiaMART listing URLs",
+            "type": "array",
+            "description": "Category listing URLs to scrape, for example https://dir.indiamart.com/impcat/industrial-valves.html. City listings such as https://dir.indiamart.com/delhi/industrial-valves.html work too. Duplicate URLs are scraped once.",
+            "editor": "stringList",
+            "prefill": ["https://dir.indiamart.com/impcat/industrial-valves.html"],
+            "default": ["https://dir.indiamart.com/impcat/industrial-valves.html"],
+            "items": {
+                "type": "string"
+            }
+        },
+        "maxResults": {
+            "title": "Maximum products",
+            "type": "integer",
+            "description": "Stop after this many products are scraped across all URLs.",
+            "minimum": 1,
+            "default": 20,
+            "editor": "number"
+        },
+        "maxPages": {
+            "title": "Maximum page loads per URL",
+            "type": "integer",
+            "description": "IndiaMART returns 28 products per page load and reshuffles them on every request. Each page load adds new products until the listing stops producing them.",
+            "minimum": 1,
+            "default": 10,
+            "editor": "number"
+        },
+        "proxyConfiguration": {
+            "title": "Proxy configuration",
+            "type": "object",
+            "description": "IndiaMART blocks datacenter IPs. Any residential proxy works; an Indian exit returns the full Indian catalogue, other countries return a reduced export catalogue.",
+            "editor": "proxy",
+            "default": {
+                "useApifyProxy": true,
+                "apifyProxyGroups": ["RESIDENTIAL"],
+                "apifyProxyCountry": "IN"
+            }
+        }
+    }
+}

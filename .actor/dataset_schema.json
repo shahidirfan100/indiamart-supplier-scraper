@@ -1,0 +1,58 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "Products and suppliers",
+            "transformation": {
+                "fields": [
+                    "productName",
+                    "price",
+                    "supplierName",
+                    "city",
+                    "yearsInBusiness",
+                    "rating",
+                    "reviewCount",
+                    "productUrl"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "productName": {
+                        "label": "Product",
+                        "format": "text"
+                    },
+                    "price": {
+                        "label": "Price",
+                        "format": "text"
+                    },
+                    "supplierName": {
+                        "label": "Supplier",
+                        "format": "text"
+                    },
+                    "city": {
+                        "label": "City",
+                        "format": "text"
+                    },
+                    "yearsInBusiness": {
+                        "label": "Years",
+                        "format": "number"
+                    },
+                    "rating": {
+                        "label": "Rating",
+                        "format": "number"
+                    },
+                    "reviewCount": {
+                        "label": "Reviews",
+                        "format": "number"
+                    },
+                    "productUrl": {
+                        "label": "Product URL",
+                        "format": "link"
+                    }
+                }
+            }
+        }
+    }
+}

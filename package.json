@@ -1,0 +1,28 @@
+{
+    "name": "indiamart-supplier-scraper",
+    "version": "1.0.0",
+    "description": "Scrapes IndiaMART category listings: product, price, supplier, location, years in business, rating and specifications.",
+    "type": "module",
+    "main": "src/main.js",
+    "scripts": {
+        "start": "node src/main.js",
+        "test": "vitest run",
+        "lint": "eslint",
+        "lint:fix": "eslint --fix",
+        "format": "prettier --write ."
+    },
+    "dependencies": {
+        "apify": "^3.8.0",
+        "impit": "^0.14.9",
+        "tough-cookie": "^6.1.0"
+    },
+    "devDependencies": {
+        "@apify/eslint-config": "^2.0.6",
+        "eslint": "^9.39.5",
+        "eslint-config-prettier": "^10.1.8",
+        "prettier": "^3.10.1",
+        "vitest": "^5.1.1"
+    },
+    "author": "Shahid Irfan",
+    "license": "ISC"
+}
